@@ -63,6 +63,6 @@ El archivo `Data.csv` debe contener las siguientes columnas:
 - `Low`: Precio mínimo
 - `Close`: Precio de cierre
 
-## 👤 Autor
+## Autor
 
 Desarrollado como proyecto académico de Minería de Datos, Jose Martin Escobar Robles.
