@@ -1,0 +1,37 @@
+# Archivos de Python
+*.py[cod]
+*$py.class
+__pycache__/
+*.so
+.Python
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+.venv
+
+# Archivos de salida generados
+*.xlsx
+*.xls
+Data_con_prediccion.xlsx
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
